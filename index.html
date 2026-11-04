@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portfolio Nomena Sahaza</title>
+<meta name="description" content="Portfolio de Nomena Sahaza, étudiante en L3 Génie Logiciel à Madagascar. Mes projets, les outils que j'utilise et comment me contacter.">
+<meta name="theme-color" content="#F2F6F2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B1512" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>
+/* Appliqué avant le premier rendu : thème mémorisé, drapeau JS et filet de sécurité */
+(function () {
+  var d = document.documentElement;
+  try {
+    var t = localStorage.getItem("theme");
+    if (t === "light" || t === "dark") d.setAttribute("data-theme", t);
+  } catch (e) {}
+  d.classList.add("js");
+  setTimeout(function () {
+    if (!d.classList.contains("ready")) d.classList.add("reveal-all");
+  }, 2500);
+})();
+</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#debut" aria-label="Retour en haut">
+      <span class="short">N<span>S</span></span><span class="full">Nomena <span>Sahaza</span></span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#apropos">À propos</a>
+      <a href="#projets">Projets</a>
+      <a href="#competences">Compétences</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="Passer en thème sombre">
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+</header>
+
+<main id="debut">
+  <span id="contenu" tabindex="-1"></span>
+  <section class="hero" id="accueil">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Salama · Atsimondrano, Madagascar</p>
+        <h1>Nomena Sahaza<span class="surname">Randrianantenaina</span></h1>
+        <p class="role">Étudiante en L3 Génie Logiciel, parcours SIO</p>
+        <p class="lead">Je construis des applications web et desktop, et j'aime surtout celles qui restent utiles quand la connexion tombe. Je termine ma licence et je cherche une première expérience en entreprise, pour apprendre sur de vrais projets.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projets">Voir mes projets</a>
+          <a class="btn" href="#contact">Me contacter</a>
+        </div>
+        <dl class="facts">
+          <div><dt>Formation</dt><dd>L3 Génie Logiciel</dd></div>
+          <div><dt>Stack</dt><dd>React · TypeScript · Python</dd></div>
+          <div><dt>Langues</dt><dd>Malagasy · Français · English</dd></div>
+        </dl>
+      </div>
+      <figure class="portrait">
+        <img src="assets/portrait.jpg" alt="Nomena Sahaza debout, les bras croisés, devant un sapin de Noël" width="800" height="1000" decoding="async" fetchpriority="high">
+        <figcaption class="tag mono">L3 · SIO · 2026</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="apropos" aria-labelledby="t-apropos">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow" aria-hidden="true">Un peu sur moi</p>
+        
+      </div>
+      <div class="about">
+        <div class="text">
+          <p>Je suis en L3 à Madagascar, parcours Services Informatiques aux Organisations, avec le génie logiciel comme spécialité. Ce qui m'intéresse, c'est tout le chemin d'une application : comprendre le besoin, la concevoir, la coder, la tester, puis la faire vivre.</p>
+          <p>J'ai travaillé sur un portail de suivi des absences, un carnet médical et une application pour les agriculteurs malgaches. Pour chacun, je suis passée par l'analyse du besoin, la modélisation, le développement, les tests et la documentation.</p>
+          <p>Aujourd'hui, je veux mettre tout ça au service d'une entreprise et apprendre le métier au contact d'une équipe.</p>
+        </div>
+        <div class="side">
+          <div>
+            <h3>Langues</h3>
+            <div class="lang"><div><b>Malagasy</b><small>Langue maternelle</small></div><div class="meter" role="img" aria-label="Niveau 4 sur 4"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></div>
+            <div class="lang"><div><b>Français</b><small>Courant</small></div><div class="meter" role="img" aria-label="Niveau 3 sur 4"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></div>
+            <div class="lang"><div><b>English</b><small>Intermédiaire</small></div><div class="meter" role="img" aria-label="Niveau 2 sur 4"><i class="on"></i><i class="on"></i><i></i><i></i></div></div>
+          </div>
+          <div>
+            <h3>Centres d'intérêt</h3>
+            <ul class="chips"><li class="chip">Musique</li><li class="chip">Sport</li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="projets" aria-labelledby="t-projets">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow" aria-hidden="true">Projets</p>
+        <h2 id="t-projets">Ce que j'ai construit</h2>
+      </div>
+
+      <article class="project">
+        <div class="meta">
+          <p class="kind mono">PLATEFORME NUMÉRIQUE</p>
+          <ul class="chips"><li class="chip soft">Multi-profils</li><li class="chip soft">Statistiques</li></ul>
+        </div>
+        <div>
+          <h3>Portail de suivi des absences</h3>
+          <p class="desc">Une plateforme où enseignants, étudiants et responsables pédagogiques suivent la même présence, de l'appel en classe jusqu'au repérage des étudiants qui risquent de décrocher.</p>
+          <ul class="feat">
+            <li><b>Enseignants</b><span>Notent les présences, les absences et les retards.</span></li>
+            <li><b>Étudiants</b><span>Voient leur taux de présence.</span></li>
+            <li><b>Responsables pédagogiques</b><span>Lisent les statistiques et repèrent ceux qui risquent de décrocher.</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="meta">
+          <p class="kind mono">DESKTOP + WEB · OFFLINE-FIRST</p>
+          <ul class="chips">
+            <li class="chip">Python</li><li class="chip">PyQt5</li><li class="chip">React</li><li class="chip">TypeScript</li><li class="chip">SQLite</li><li class="chip">MySQL</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Carnet médical</h3>
+          <p class="desc">Une application de suivi médical qui fonctionne en ligne comme hors connexion, pour que le travail continue même quand le réseau manque.</p>
+          <ul class="feat">
+            <li><b>Patients</b><span>Le dossier et le suivi de chacun.</span></li>
+            <li><b>Consultations</b><span>L'historique des visites.</span></li>
+            <li><b>Prescriptions</b><span>Les traitements prescrits.</span></li>
+            <li><b>Rendez-vous</b><span>La planification.</span></li>
+          </ul>
+          <div class="algos">
+            <span class="mono">Algorithmes utilisés</span>
+            <ul class="chips"><li class="chip soft">KMP</li><li class="chip soft">Glouton</li><li class="chip soft">Programmation dynamique</li><li class="chip soft">AVL</li><li class="chip soft">Hash</li><li class="chip soft">Heap</li></ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="meta">
+          <p class="kind mono">PROGRESSIVE WEB APP</p>
+          <ul class="chips">
+            <li class="chip">React</li><li class="chip">TypeScript</li><li class="chip">Vite</li><li class="chip">Tailwind CSS</li>
+          </ul>
+        </div>
+        <div>
+          <h3>TANTSAHA connect</h3>
+          <p class="desc">Une application pour les agriculteurs malgaches, qu'on installe sur le téléphone et qui marche sans connexion.</p>
+          <ul class="feat">
+            <li><b>Conseils agricoles</b><span>Des recommandations selon les cultures.</span></li>
+            <li><b>Suivi des activités</b><span>Les travaux et tâches de l'exploitation.</span></li>
+            <li><b>Alertes</b><span>Les informations à ne pas rater.</span></li>
+            <li><b>Prévisions météo</b><span>Pour anticiper le temps qui vient.</span></li>
+          </ul>
+          <p class="note">Tantsaha veut dire « agriculteur » en malagasy.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="competences" aria-labelledby="t-competences">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow" aria-hidden="true">Compétences</p>
+        <h2 id="t-competences">Ce que j'utilise</h2>
+      </div>
+      <dl class="skills">
+        <div class="skill-row"><dt>Développement web</dt><dd><ul class="chips"><li class="chip">HTML5</li><li class="chip">CSS3</li><li class="chip">JavaScript</li><li class="chip">React</li><li class="chip">TypeScript</li><li class="chip">Vite</li></ul></dd></div>
+        <div class="skill-row"><dt>Développement desktop</dt><dd><ul class="chips"><li class="chip">Python</li><li class="chip">PyQt5</li></ul></dd></div>
+        <div class="skill-row"><dt>Bases de données</dt><dd><ul class="chips"><li class="chip">SQLite</li><li class="chip">MySQL</li><li class="chip">Conception de bases relationnelles</li><li class="chip">Gestion de bases relationnelles</li></ul></dd></div>
+        <div class="skill-row"><dt>Algorithmique et structures de données</dt><dd><ul class="chips"><li class="chip">KMP</li><li class="chip">Algorithme glouton</li><li class="chip">Programmation dynamique</li><li class="chip">Arbres AVL</li><li class="chip">Tables de hachage</li><li class="chip">Tas binaire</li></ul></dd></div>
+        <div class="skill-row"><dt>Sécurité applicative</dt><dd><ul class="chips"><li class="chip">Authentification</li><li class="chip">Hachage des mots de passe</li></ul></dd></div>
+        <div class="skill-row"><dt>Modélisation</dt><dd><ul class="chips"><li class="chip">Analyse des besoins</li><li class="chip">UML</li><li class="chip">MERISE</li><li class="chip">Cas d'utilisation</li><li class="chip">Séquence</li><li class="chip">Classes</li></ul></dd></div>
+        <div class="skill-row"><dt>Gestion de projet</dt><dd><ul class="chips"><li class="chip">Analyse fonctionnelle</li><li class="chip">Conception</li><li class="chip">Développement</li><li class="chip">Tests</li><li class="chip">Documentation</li></ul></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="block" id="parcours" aria-labelledby="t-parcours">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow" aria-hidden="true">Parcours</p>
+        <h2 id="t-parcours">Mon parcours</h2>
+      </div>
+      <ol class="path">
+        <li><span class="year mono">2024 – 2025</span><div><h3>Licence 1 et 2, Informatique General</h3><p>Parcours SIO, Services Informatiques aux Organisations.</p></div></li>
+        <li><span class="year mono">2026</span><div><h3>Licence 3, Génie Logiciel</h3><p>Parcours SIO, Services Informatiques aux Organisations.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="contact" aria-labelledby="t-contact">
+    <div class="wrap contact">
+      <div>
+        <p class="eyebrow" aria-hidden="true">Contact</p>
+        <h2 id="t-contact">Écrivez-moi</h2>
+        <p class="lead">Si mon profil vous intéresse, écrivez-moi ou appelez-moi. Je cherche une première expérience en entreprise, en conception, développement ou maintenance d'applications.</p>
+        <div class="cta"><a class="btn primary" href="mailto:nomenasahazarandrianantenaina@gmail.com">M'écrire</a></div>
+      </div>
+      <ul class="list">
+        <li><span class="k">E-mail</span><span class="v">nomenasahazarandrianantenaina@gmail.com</span><button class="copy" type="button" data-copy="nomenasahazarandrianantenaina@gmail.com" aria-label="Copier l'adresse e-mail">Copier</button></li>
+        <li><span class="k">Téléphone</span><span class="v">038 66 816 91</span><button class="copy" type="button" data-copy="0386681691" aria-label="Copier le numéro de téléphone">Copier</button></li>
+        <li><span class="k">Adresse</span><span class="v">FA III 123G Antanetibe, 102 Atsimondrano</span><button class="copy" type="button" data-copy="FA III 123G Antanetibe, 102 Atsimondrano" aria-label="Copier l'adresse postale">Copier</button></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Nomena Sahaza Randrianantenaina</span>
+    <span class="mono">Génie Logiciel · SIO</span>
+    <a class="mono" href="#debut">Remonter ↑</a>
+  </div>
+</footer>
+
+<p class="sr-only" id="status" role="status" aria-live="polite"></p>
+
+
+<script src="js/script.js"></script>
+</body>
+</html>
